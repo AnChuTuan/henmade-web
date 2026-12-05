@@ -37,6 +37,8 @@ export async function onRequest(context) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
   <title>${esc(title)}</title>
+  <title>${esc(title)}</title>
+  <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1izKH6bH0HTpVhsUBccblLQPxq-e_1oUF" />
   <meta name="description" content="${esc(description)}" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="${esc(title)}" />
