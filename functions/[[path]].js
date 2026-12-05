@@ -3,6 +3,7 @@ const GAS_URL = 'https://script.google.com/macros/s/AKfycbwBbGGbQQBFMsVBt8O64xgN
 export async function onRequest(context) {
   const url = new URL(context.request.url);
   const path = url.pathname.replace(/\/+$/, '');
+  if (path === '/banner.png') return context.next();
 
   let title = 'Hên Made - Phụ kiện thủ công Gốm & Khảm trai';
   let description = 'Phụ kiện thủ công từ Gốm & Khảm trai — Mang chút Hên dịu dàng đến mỗi ngày của bạn.';
