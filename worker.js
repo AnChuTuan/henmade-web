@@ -1,4 +1,4 @@
-const GAS_URL = 'DAN_LINK_WEB_APP_EXEC_CUA_BAN_VAO_DAY';
+const GAS_URL = 'https://script.google.com/macros/s/AKfycbwBbGGbQQBFMsVBt8O64xgNJZeHPRa88G023nZ_Wop_3u9nXfcQ6YidqZWegFCa68W7/exec';
 
 export default {
   async fetch(request) {
